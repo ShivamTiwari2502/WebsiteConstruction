@@ -83,7 +83,7 @@ export default function UnderConstructionII() {
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-white mb-3 md:mb-4 lg:mb-5 tracking-tight leading-tight px-4">
             <span className="inline-block animate-pulse">The</span>{' '}
             <span className="inline-block bg-gradient-to-r from-yellow-300 via-orange-400 to-yellow-300 bg-clip-text text-transparent animate-pulse bg-[length:200%_auto] animate-gradient" style={{ animationDelay: '0.2s' }}>
-              Website
+              BrandVD Communications
             </span>{' '}
             <span className="inline-block animate-pulse" style={{ animationDelay: '0.4s' }}>is</span>
           </h1>
