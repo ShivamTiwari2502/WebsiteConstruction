@@ -117,7 +117,7 @@ export default function UnderConstructionII() {
             <div className="text-gray-400 text-xs md:text-sm lg:text-base">Working</div>
           </div>
           <div className="bg-white/5 backdrop-blur-sm rounded-xl p-3 md:p-4 lg:p-6 border border-white/10 hover:border-pink-400/30 transition-all duration-300 hover:scale-105 cursor-pointer">
-            <div className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-pink-400 mb-1 md:mb-2">Soon</div>
+            <div className="text-2xl md:text-3xl lg:text-4xl xl:text-5xl font-bold text-pink-400 mb-1 md:mb-2">1 Jan 2026</div>
             <div className="text-gray-400 text-xs md:text-sm lg:text-base">Launch</div>
           </div>
         </div>
