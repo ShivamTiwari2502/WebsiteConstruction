@@ -1,10 +1,12 @@
 import './App.css'
 import UnderConstruction from './UnderConstruction'
+import UnderConstructionII from './UnderConstruction2'
 
 function App() {
   return (
     <>
-    <UnderConstruction/>
+    {/* <UnderConstruction/> */}
+    <UnderConstructionII/>
     </>
   )
 }
